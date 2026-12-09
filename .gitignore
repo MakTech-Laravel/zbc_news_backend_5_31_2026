@@ -23,8 +23,6 @@ Homestead.json
 Homestead.yaml
 Thumbs.db
 
-.env
-.env.*
 !.env.example
 branch_structure.json
 temp_auto_push.bat
