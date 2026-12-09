@@ -44,6 +44,17 @@ class SiteSettingsController extends Controller
                 'google_adsense_banner_slot',
                 'google_adsense_sidebar_slot',
                 'google_adsense_square_slot',
+                'social_facebook_url',
+                'social_x_url',
+                'social_linkedin_url',
+                'social_tiktok_url',
+                'social_instagram_url',
+                'contact_general_email',
+                'contact_press_email',
+                'contact_advertising_email',
+                'contact_corrections_email',
+                'contact_office_address',
+                'contact_office_maps_url',
             ] as $field
         ) {
             if (array_key_exists($field, $data) && is_string($data[$field])) {

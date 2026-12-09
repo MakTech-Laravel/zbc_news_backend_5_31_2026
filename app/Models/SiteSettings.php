@@ -50,6 +50,17 @@ class SiteSettings extends Model
         'enable_comments',
         'admin_notification_channels',
         'admin_notification_email',
+        'social_facebook_url',
+        'social_x_url',
+        'social_linkedin_url',
+        'social_tiktok_url',
+        'social_instagram_url',
+        'contact_general_email',
+        'contact_press_email',
+        'contact_advertising_email',
+        'contact_corrections_email',
+        'contact_office_address',
+        'contact_office_maps_url',
     ];
 
     protected $casts = [
